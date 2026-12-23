@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="tile" x2=".15" y2="1">
+   <stop stop-color="#5ad2be"/><stop offset=".53" stop-color="#179d98"/><stop offset="1" stop-color="#116469"/>
+ </linearGradient>
+ <linearGradient id="fur" x2=".1" y2="1">
+   <stop stop-color="#fff8e6"/><stop offset="1" stop-color="#f5e5ce"/>
+ </linearGradient>
+ <linearGradient id="board" x2="0" y2="1"><stop stop-color="#38495a"/><stop offset="1" stop-color="#1a2537"/></linearGradient>
+ <path id="s" d="M512 100C680 100 770 90 843 163C920 240 924 318 924 512C924 695 926 781 853 854C780 927 691 924 512 924C333 924 244 927 171 854C98 781 100 695 100 512C100 318 104 240 181 163C254 90 344 100 512 100Z"/>
+ <filter x="-.3" y="-.3" width="1.6" height="1.6" id="shadow"><feGaussianBlur stdDeviation="16"/></filter>
+ <path id="cat" d="M254 445 Q247 344 272 244 Q284 201 330 222 Q380 242 435 300 Q511 282 589 300 Q644 242 694 222 Q740 201 752 244 Q777 344 770 445 C817 526 757 648 512 648 C267 648 207 526 254 445Z"/>
+ <clipPath id="clip"><use xlink:href="#cat"/></clipPath>
+ <g id="key"><rect y="9" width="82" height="59" rx="14" fill="#92a5b0"/><rect width="82" height="59" rx="14" fill="#f7faf5"/></g>
+ <g id="paw">
+ <rect x="0" y="12" width="156" height="119" rx="58" fill="#151e2b" opacity=".6"/>
+ <rect width="156" height="119" rx="58" fill="url(#fur)"/>
+ <path d="M52 115 Q47 93 55 83 M104 115 Q109 93 101 83" fill="none" stroke="#dcc5a9" stroke-width="8" stroke-linecap="round"/>
+ </g>
+</defs>
+<use xlink:href="#s" transform="translate(0 17)" fill="#081922" opacity=".36" filter="url(#shadow)"/>
+<use xlink:href="#s" fill="url(#tile)"/>
+<use xlink:href="#s" fill="none" stroke="#e1fff2" stroke-opacity=".24" stroke-width="6"/>
+<g transform="translate(0 -4)">
+<use xlink:href="#cat" transform="translate(0 20)" opacity=".32" filter="url(#shadow)"/>
+<use xlink:href="#cat" fill="url(#fur)"/>
+<g clip-path="url(#clip)">
+ <path d="M193 500 Q444 512 504 248 L239 166Z" fill="#f8b261"/>
+ <path d="M831 485 Q640 523 542 265 L786 162Z" fill="#5b6271"/>
+ <path d="M292 379 Q285 316 302 257 Q339 276 385 326 Q331 341 292 379Z M732 379 Q739 316 722 257 Q685 276 639 326 Q693 341 732 379Z" fill="#eb8f80"/>
+</g>
+<g fill="#172b35"><ellipse cx="394" cy="456" rx="24" ry="31"/><ellipse cx="630" cy="456" rx="24" ry="31"/>
+<path d="M491 485 Q491 477 501 477 L523 477 Q540 479 526 494 L518 502 Q512 509 505 502Z"/></g>
+<path d="M512 496 Q484 539 458 509 M512 496 Q540 539 566 509" stroke="#172b35" stroke-width="11" fill="none" stroke-linecap="round"/>
+<g fill="#fff9f3"><circle cx="387" cy="446" r="7"/><circle cx="623" cy="446" r="7"/></g>
+<g fill="#eea792"><ellipse cx="337" cy="510" rx="33" ry="14"/><ellipse cx="687" cy="510" rx="33" ry="14"/></g>
+<rect x="185" y="598" width="654" height="230" rx="51" fill="#172738" filter="url(#shadow)" opacity=".5"/>
+<rect x="185" y="588" width="654" height="230" rx="51" fill="#11212c"/>
+<rect x="185" y="570" width="654" height="230" rx="51" fill="url(#board)" stroke="#526477" stroke-width="5"/>
+<g transform="translate(216 603)">
+ <use xlink:href="#key"/><use xlink:href="#key" x="102"/><use xlink:href="#key" x="204"/><use xlink:href="#key" x="306"/><use xlink:href="#key" x="408"/><use xlink:href="#key" x="510"/>
+ <use xlink:href="#key" y="92"/><use xlink:href="#key" x="102" y="92"/><use xlink:href="#key" x="408" y="92"/><use xlink:href="#key" x="510" y="92"/>
+ <rect x="204" y="101" width="184" height="59" rx="14" fill="#c78739"/><rect x="204" y="92" width="184" height="59" rx="14" fill="#ffca6b"/>
+</g>
+<use xlink:href="#paw" x="262" y="537"/><use xlink:href="#paw" x="606" y="537"/>
+</g>
+</svg>

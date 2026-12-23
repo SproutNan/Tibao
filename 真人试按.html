@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>缇宝 · 真人试按</title>
+<style>
+body{background:#f1f5f2;color:#163e35;font:17px/1.65 system-ui;margin:5vh auto;padding:0 5%;max-width:800px}main{background:white;padding:4% 6%;border-radius:22px}h1{font-size:30px;margin:0 0 12px}p{margin:10px 0}small{color:#48685d}section{display:flex;gap:12px;margin:24px 0}div{text-align:center;background:#edf1ef;border-radius:15px;flex:1;padding:15px 0}strong{display:block;font:600 38px system-ui}.on{background:#c0f0d4}button{background:#125440;color:white;border:none;padding:10px 20px;border-radius:24px;font-size:16px;cursor:pointer}output{margin-left:14px;font-weight:600}footer{margin-top:16px}b{color:#146952}
+</style>
+<main><h1>缇宝 · 真人试按</h1>
+<p>① 先在 Mac 按 <b>A</b>，在 外接键盘 按 <b>B</b>。两格都亮后点「清零」。</p>
+<p>② 点菜单栏爪印，只勾选「Mac 内置键盘」，再打开菜单选「试锁所选键盘 15 秒」。看到试锁提示后，回到此页，在 Mac 按 <b>A</b>，在 外接键盘 按 <b>B</b>。应只有 B 亮。</p>
+<p>③ 试锁期间在 外接键盘 按 <b>左 Ctrl + 左 Alt + Esc</b>。看到恢复提示后，在 Mac 按 <b>C</b>。若等到 15 秒才恢复，只能确认超时解锁。</p>
+<section><div id="KeyA"><strong>A</strong>Mac · 试锁时</div><div id="KeyB"><strong>B</strong>外接键盘 · 试锁时</div><div id="KeyC"><strong>C</strong>Mac · 解锁后</div></section>
+<button>清零</button><output aria-live="polite"></output>
+<footer><small>本页仅显示收到的 A、B、C，不区分键盘来源，不保存或上传。若未进入试锁，可在爪印菜单查看「输入监控设置」。随时可用鼠标点「恢复所有键盘」。</small></footer></main>
+<script>
+const out=document.querySelector('output'),keys=new Set();
+function update(){out.textContent=!document.hasFocus()?'请点页面空白处继续':keys.size?'已收到 '+[...keys].join(' · '):'等待试按'}
+window.onblur=window.onfocus=update;
+document.onkeydown=e=>{if(!['KeyA','KeyB','KeyC'].includes(e.code)||e.metaKey||e.altKey||e.ctrlKey)return;e.preventDefault();document.getElementById(e.code).classList.add('on');keys.add(e.code.slice(-1));update()};
+document.querySelector('button').onclick=()=>{keys.clear();document.querySelectorAll('div').forEach(d=>d.classList.remove('on'));update()};update()
+</script></html>
